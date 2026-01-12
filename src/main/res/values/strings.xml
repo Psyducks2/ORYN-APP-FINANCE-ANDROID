@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ORYN</string>
+    <string name="app_description">Rastreador de Finanças Pessoais</string>
+    <string name="home">Início</string>
+    <string name="add_transaction">Nova Transação</string>
+    <string name="reports">Relatórios</string>
+    <string name="balance">Saldo</string>
+    <string name="income">Receitas</string>
+    <string name="expense">Despesas</string>
+    <string name="recent_transactions">Transações Recentes</string>
+    <string name="no_transactions">Nenhuma transação ainda!</string>
+    <string name="add_first_transaction">Adicione sua primeira transação</string>
+</resources>
